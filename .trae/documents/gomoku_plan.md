@@ -2,29 +2,29 @@
 
 ## 1. Project Initialization
 
-* [ ] Initialize a new React project using Vite with TypeScript (`npm create vite@latest . -- --template react-ts`).
+* [x] Initialize a new React project using Vite with TypeScript (`npm create vite@latest . -- --template react-ts`).
 
-* [ ] Install necessary dependencies (e.g., `classnames` for easier styling logic).
+* [x] Install necessary dependencies (e.g., `classnames` for easier styling logic).
 
-* [ ] Set up project structure (`src/components`, `src/hooks`, `src/styles`, `src/types`).
+* [x] Set up project structure (`src/components`, `src/hooks`, `src/styles`, `src/types`).
 
 ## 2. Game Logic Implementation
 
-* [ ] Define TypeScript interfaces in `src/types/game.ts`:
+* [x] Define TypeScript interfaces in `src/types/game.ts`:
 
   * `Player`: 'black' | 'white'
 
   * `CellState`: Player | null
 
-  * `Board`: CellState\[]\[]
+  * `Board`: CellState[][]
 
   * `GameStatus`: 'setup' | 'playing' | 'finished'
 
   * `Winner`: Player | 'draw' | null
 
-* [ ] Develop `useGomoku` hook to manage game state.
+* [x] Develop `useGomoku` hook to manage game state.
 
-  * [ ] **State**:
+  * [x] **State**:
 
     * `board`: `Board`
 
@@ -38,7 +38,7 @@
 
     * `winningLine`: `[number, number][]` (coordinates of winning stones)
 
-  * [ ] **Actions**:
+  * [x] **Actions**:
 
     * `initializeGame(size: number, startPlayer: Player)`: Resets board and starts game.
 
@@ -46,49 +46,49 @@
 
     * `resetGame()`: Returns to setup.
 
-  * [ ] **Win Detection Algorithm**:
+  * [x] **Win Detection Algorithm**:
 
     * Check horizontal, vertical, diagonal, and anti-diagonal directions for 5 consecutive stones of the same color.
 
 ## 3. UI Components Development
 
-* [ ] **App Component**: Main container managing the view switching (Setup vs Game).
+* [x] **App Component**: Main container managing the view switching (Setup vs Game).
 
-* [ ] **SetupScreen Component**:
+* [x] **SetupScreen Component**:
 
-  * [ ] Form to select Board Size (Input type number/range, min 20, max 50).
+  * [x] Form to select Board Size (Input type number/range, min 20, max 50).
 
-  * [ ] Radio buttons/Toggle for "Play as Black (First)" or "Play as White".
+  * [x] Radio buttons/Toggle for "Play as Black (First)" or "Play as White".
 
-  * [ ] "Start Game" button with hover effects.
+  * [x] "Start Game" button with hover effects.
 
-* [ ] **Board Component**:
+* [x] **Board Component**:
 
-  * [ ] Dynamic grid rendering based on `boardSize`.
+  * [x] Dynamic grid rendering based on `boardSize`.
 
-  * [ ] CSS Grid implementation.
+  * [x] CSS Grid implementation.
 
-  * [ ] Click handlers for intersections.
+  * [x] Click handlers for intersections.
 
-* [ ] **Stone Component**:
+* [x] **Stone Component**:
 
-  * [ ] Visual representation of Black and White pieces.
+  * [x] Visual representation of Black and White pieces.
 
-* [ ] **GameInfo Component**:
+* [x] **GameInfo Component**:
 
-  * [ ] Display current player turn.
+  * [x] Display current player turn.
 
-  * [ ] Game Over modal or overlay with "Play Again" and "Back to Menu" options.
+  * [x] Game Over modal or overlay with "Play Again" and "Back to Menu" options.
 
 ## 4. Cyberpunk Styling (Theming)
 
-* [ ] **Design System**:
+* [x] **Design System**:
 
   * **Colors**: Dark background (Deep Blue/Black), Neon Cyan (Grid/Player 1), Neon Pink/Magenta (Player 2/Highlights).
 
   * **Typography**: Tech/Futuristic font (import 'Orbitron' from Google Fonts).
 
-* [ ] **Visual Effects**:
+* [x] **Visual Effects**:
 
   * **Grid**: Glowing lines.
 
@@ -98,11 +98,10 @@
 
 ## 5. Testing & Refinement
 
-* [ ] Test win conditions on boundaries of the board.
+* [x] Test win conditions on boundaries of the board.
 
-* [ ] Verify board size constraints (20-50).
+* [x] Verify board size constraints (20-50).
 
-* [ ] Ensure performance with large boards.
+* [x] Ensure performance with large boards.
 
-* [ ] Polish animations and responsiveness.
-
+* [x] Polish animations and responsiveness.
